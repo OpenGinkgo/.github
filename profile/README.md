@@ -6,3 +6,16 @@
 ---
 
 
+### About
+
+**OpenGinkgo** is an open-source initiative dedicated to reverse-engineering, documenting, and porting alternative operating systems (such as Ubuntu Touch and Linux distributions) to the **Xiaomi Redmi Note 8 (`ginkgo` / Qualcomm SM6125)**.
+
+Beyond shipping bootable images, our main goal is to build an open, reproducible knowledge base of the device's hardware quirks, bootloader behavior, Device Tree (`DTB`), and kernel configurations so any developer can build on top of it.
+
+### Projects
+
+- **[Ubuntu Touch port for Ginkgo](https://github.com/swinit-dev/GinkgoTouch)** — Halium 11 / Ubuntu Touch 24.04 port and bring-up tools for `ginkgo`. (The repository will be transferred soon)
+
+---
+
+*Made with ❤️ for the community*
