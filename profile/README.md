@@ -1,3 +1,3 @@
 # OpenGinkgo
 
-*Making Gingo Open*
+*Making Ginkgo Open*
