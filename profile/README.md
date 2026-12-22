@@ -1,0 +1,3 @@
+# OpenGinkgo
+
+*Making Gingo Open*
