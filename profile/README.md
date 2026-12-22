@@ -1,4 +1,4 @@
 <div align="center">
-  <h1>OpenGinkgo</h1>
+  <img src="../OpenGinkgo-Logo.svg" width="140" alt="OpenGinkgo" />
   <p><strong>Making Ginkgo Open</strong></p>
 </div>
