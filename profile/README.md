@@ -13,8 +13,8 @@ Beyond shipping bootable images, our main goal is to build an open, reproducible
 
 ### Projects
 
-- **[Ubuntu Touch port for Ginkgo](https://github.com/swinit-dev/GinkgoTouch)** — Halium 11 / Ubuntu Touch 24.04 port and bring-up tools for `ginkgo`. *(The repository will be transferred soon)*
 - **[Halium kernel for Ginkgo](https://github.com/OpenGinkgo/halium-kernel-xiaomi-ginkgo)** — Halium 11 / Linux 4.14.190 kernel source for `ginkgo` (Qualcomm SM6125), forked from LineageOS and patched for Ubuntu Touch and other systems.
+- **[Ubuntu Touch port for Ginkgo](https://github.com/swinit-dev/GinkgoTouch)** — Halium 11 / Ubuntu Touch 24.04 port and bring-up tools for `ginkgo`. *(The repository will be transferred soon)*
 
 ---
 
