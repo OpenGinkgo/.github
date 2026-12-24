@@ -1,11 +1,11 @@
-[![Keep Android Open](https://img.shields.io/badge/Keep_Android_Open-Support_Android-red)](https://keepandroidopen.org)
-
 <div align="center">
   <img src="../OpenGinkgo-Logo.svg" width="500" alt="OpenGinkgo" />
   <p><strong>Making Ginkgo Open</strong></p>
 </div>
 
 ---
+
+[![Keep Android Open](https://img.shields.io/badge/Keep_Android_Open-Support_Android-red)](https://keepandroidopen.org)
 
 ### About
 
