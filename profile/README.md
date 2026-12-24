@@ -1,4 +1,4 @@
-<script src="https://keepandroidopen.org/banner.js"></script>
+[![Keep Android Open](https://img.shields.io/badge/Keep_Android_Open-Support_Android-red)](https://keepandroidopen.org)
 
 <div align="center">
   <img src="../OpenGinkgo-Logo.svg" width="500" alt="OpenGinkgo" />
