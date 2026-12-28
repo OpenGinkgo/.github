@@ -24,6 +24,10 @@ Beyond shipping bootable images, our main goal is to build an open, reproducible
 
 ---
 
+Please open Issues in the [BugTracker](https://github.com/OpenGinkgo/BugTracker) repository.
+
+---
+
 *Made with ❤️ for the community*
 
 <sub>The Android robot in the OpenGinkgo logo is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.</sub>
